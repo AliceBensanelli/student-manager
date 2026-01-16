@@ -1,0 +1,34 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Mario Rossi",
+      "email": "mario@email.com",
+      "course": "Java"
+    },
+    {
+      "id": "3",
+      "name": "Andrea Merlo",
+      "email": "andrea@email.com",
+      "course": "C#"
+    },
+    {
+      "id": "5cfa",
+      "name": "Pino Pane",
+      "email": "pino@email.com",
+      "course": "React"
+    },
+    {
+      "id": "b18f",
+      "name": "Luca Barbanera",
+      "email": "luca@email.com",
+      "course": "C#"
+    },
+    {
+      "id": "e654",
+      "name": "Paolo Bitta",
+      "email": "paolo@email.com",
+      "course": "Commerciale"
+    }
+  ]
+}
